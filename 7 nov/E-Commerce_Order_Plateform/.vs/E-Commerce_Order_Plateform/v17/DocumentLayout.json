@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Assignment\\7 nov\\E-Commerce_Order_Plateform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DDD183-2909-4462-BE3E-85FFACD8D76B}|E-Commerce_Order_Plateform.csproj|c:\\users\\deeptisa\\onedrive - infinite computer solutions (india) limited\\desktop\\training_session_2\\nov\\assignment\\7 nov\\e-commerce_order_plateform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7DDD183-2909-4462-BE3E-85FFACD8D76B}|E-Commerce_Order_Plateform.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Assignment\\7 nov\\E-Commerce_Order_Plateform\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\deeptisa\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\training_session_2\\nov\\Assignment\\7 nov\\E-Commerce_Order_Plateform\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T05:59:58.787Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

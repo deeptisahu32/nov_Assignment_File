@@ -6,6 +6,8 @@ using System.Threading.Tasks;
 
 namespace calculate_Interest
 {
+
+    // method overloded used
     public class Interest
     {
         public void GetInterestInfo(double P,double R)

@@ -1,0 +1,7 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\AutoCare_Solutions\bin\Debug\AutoCare_Solutions.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\AutoCare_Solutions\bin\Debug\AutoCare_Solutions.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\AutoCare_Solutions\bin\Debug\AutoCare_Solutions.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\AutoCare_Solutions\obj\Debug\AutoCare_Solutions.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\AutoCare_Solutions\obj\Debug\AutoCare_Solutions.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\AutoCare_Solutions\obj\Debug\AutoCare_Solutions.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\AutoCare_Solutions\obj\Debug\AutoCare_Solutions.pdb

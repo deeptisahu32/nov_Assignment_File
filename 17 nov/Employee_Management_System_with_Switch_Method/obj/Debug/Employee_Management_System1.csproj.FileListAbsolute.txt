@@ -1,0 +1,15 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\Employee_Management_System1\bin\Debug\Employee_Management_System1.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\Employee_Management_System1\bin\Debug\Employee_Management_System1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\Employee_Management_System1\bin\Debug\Employee_Management_System1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\Employee_Management_System1\obj\Debug\Employee_Management_System1.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\Employee_Management_System1\obj\Debug\Employee_Management_System1.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\Employee_Management_System1\obj\Debug\Employee_Management_System1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Practice\14 nov Windows app\Employee_Management_System1\obj\Debug\Employee_Management_System1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\bin\Debug\Employee_Management_System1.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\bin\Debug\Employee_Management_System1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\bin\Debug\Employee_Management_System1.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\obj\Debug\Employee_Management_System1.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\obj\Debug\Employee_Management_System1.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\obj\Debug\Employee_Management_System1.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\obj\Debug\Employee_Management_System1.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Employee_Management_System1\obj\Debug\Employee_Management_System1.pdb

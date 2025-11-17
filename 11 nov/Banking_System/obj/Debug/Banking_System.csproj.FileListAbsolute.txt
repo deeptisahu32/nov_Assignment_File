@@ -1,0 +1,8 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\bin\Debug\Banking_System.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\bin\Debug\Banking_System.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\bin\Debug\Banking_System.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\obj\Debug\Banking_System.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\obj\Debug\Banking_System.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\obj\Debug\Banking_System.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\obj\Debug\Banking_System.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Documents\Training session practice .netc#\training_session_2\Banking_System\obj\Debug\Banking_System.exe.config

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Student_Marks_Evaluation_system", "Student_Marks_Evaluation_system.csproj", "{FC449700-FE21-4F97-85DD-38142214A7CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC449700-FE21-4F97-85DD-38142214A7CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC449700-FE21-4F97-85DD-38142214A7CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC449700-FE21-4F97-85DD-38142214A7CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC449700-FE21-4F97-85DD-38142214A7CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {701742BF-6B81-4BE5-BF57-E708EA75DA0C}
+	EndGlobalSection
+EndGlobal

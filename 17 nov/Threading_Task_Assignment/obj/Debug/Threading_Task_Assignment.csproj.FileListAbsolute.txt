@@ -1,0 +1,8 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\bin\Debug\Threading_Task_Assignment.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\bin\Debug\Threading_Task_Assignment.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\bin\Debug\Threading_Task_Assignment.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\obj\Debug\Threading_Task_Assignment.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\obj\Debug\Threading_Task_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\obj\Debug\Threading_Task_Assignment.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\obj\Debug\Threading_Task_Assignment.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\17 nov\Threading_Task_Assignment\obj\Debug\Threading_Task_Assignment.exe.config

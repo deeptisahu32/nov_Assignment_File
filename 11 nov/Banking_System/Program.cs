@@ -9,6 +9,7 @@ namespace Banking_System
 {
     internal class Program
     {
+        //opeartors overloaded
         static void Main(string[] args)
         {
             BankAccount A1 = new BankAccount("Ac1", "Rishi", 30000);

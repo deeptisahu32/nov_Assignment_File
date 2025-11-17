@@ -13,13 +13,13 @@ namespace Online_Utility_Billing_System
 
             Console.WriteLine("=== Utility Billing System ===");
             Console.Write("Enter number of customers: ");
-            int n = int.Parse(Console.ReadLine());
+            int n = Convert.ToInt32(Console.ReadLine());
 
             for (int i = 0; i < n; i++)
             {
                 Console.WriteLine($"\nCustomer {i + 1}:");
                 Console.Write("Enter Customer ID: ");
-                int id = int.Parse(Console.ReadLine());
+                int id = Convert.ToInt32(Console.ReadLine());
 
                 Console.Write("Enter Customer Name: ");
                 string name = Console.ReadLine();
@@ -27,7 +27,7 @@ namespace Online_Utility_Billing_System
                 Customer cust = new Customer(id, name);
                 UtilityBilling bill = new UtilityBilling(cust);
 
-                Console.WriteLine("Enter usage readings (comma separated): ");
+                Console.WriteLine("Enter monthly usage readings in units : ");
                 string[] inputReadings = Console.ReadLine().Split(',');
                 int[] readings = Array.ConvertAll(inputReadings, int.Parse);
 
