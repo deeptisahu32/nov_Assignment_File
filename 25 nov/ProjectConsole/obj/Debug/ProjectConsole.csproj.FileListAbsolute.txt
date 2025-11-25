@@ -1,0 +1,11 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\bin\Debug\ProjectConsole.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\bin\Debug\ProjectConsole.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\bin\Debug\ProjectConsole.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\bin\Debug\Projectlib.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\bin\Debug\Projectlib.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\obj\Debug\ProjectConsole.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\obj\Debug\ProjectConsole.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\obj\Debug\ProjectC.5E7F7F5B.Up2Date
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\obj\Debug\ProjectConsole.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\obj\Debug\ProjectConsole.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\25 nov\ProjectConsole\obj\Debug\ProjectConsole.exe.config
