@@ -1,0 +1,7 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\18 nov\Student\obj\Debug\Student.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\18 nov\Student\obj\Debug\Student.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\18 nov\Student\bin\Debug\Student.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\18 nov\Student\bin\Debug\Student.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\18 nov\Student\bin\Debug\Student.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\18 nov\Student\obj\Debug\Student.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\18 nov\Student\obj\Debug\Student.pdb

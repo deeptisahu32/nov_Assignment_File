@@ -1,0 +1,13 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\bin\Debug\ServerApp.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\bin\Debug\ServerApp.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\bin\Debug\ServerApp.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\bin\Debug\InterfaceLibrary.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\bin\Debug\InterfaceLibrary.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\obj\Debug\ServerApp.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\obj\Debug\ServerApp.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\obj\Debug\ServerApp.csproj.Up2Date
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\obj\Debug\ServerApp.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\obj\Debug\ServerApp.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\obj\Debug\ServerApp.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\bin\Debug\ClassLibrary.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\ServerApp\bin\Debug\ClassLibrary.pdb

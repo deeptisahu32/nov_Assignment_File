@@ -1,0 +1,6 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\InterfaceLibrary\bin\Debug\InterfaceLibrary.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\InterfaceLibrary\bin\Debug\InterfaceLibrary.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\InterfaceLibrary\obj\Debug\InterfaceLibrary.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\InterfaceLibrary\obj\Debug\InterfaceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\InterfaceLibrary\obj\Debug\InterfaceLibrary.dll
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\19 nov\InterfaceLibrary\obj\Debug\InterfaceLibrary.pdb

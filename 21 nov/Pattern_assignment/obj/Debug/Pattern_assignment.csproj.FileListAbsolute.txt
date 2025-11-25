@@ -1,0 +1,8 @@
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\bin\Debug\Pattern_assignment.exe.config
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\bin\Debug\Pattern_assignment.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\bin\Debug\Pattern_assignment.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\obj\Debug\Pattern_assignment.csproj.AssemblyReference.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\obj\Debug\Pattern_assignment.csproj.CoreCompileInputs.cache
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\obj\Debug\Pattern_assignment.exe
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\obj\Debug\Pattern_assignment.pdb
+C:\Users\deeptisa\OneDrive - Infinite Computer Solutions (India) Limited\Desktop\training_session_2\nov\Assignment\21 nov\Pattern_assignment\obj\Debug\Pattern_assignment.exe.config

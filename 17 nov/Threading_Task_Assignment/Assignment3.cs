@@ -11,7 +11,7 @@ namespace Threading_Task_Assignment
         static void Main(string[] args)
         {
 
-            int number = 5;
+            int number = 3;
 
             Task<int> factorialTask = Task.Run(() =>
             {
